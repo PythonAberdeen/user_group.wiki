@@ -7,7 +7,8 @@ https://projects.raspberrypi.org/en/codeclub/python-module-1
 https://projects.raspberrypi.org/en/codeclub/python-module-2
 https://projects.raspberrypi.org/en/codeclub/python-additional-projects
 
-##Automate the boring stuff!
+## More advanced
+### Automate the boring stuff!
 Al Sweigart created a great book called _Automate The Boring Stuff With Python_. 
 
 Read the book for free on the author’s site 
