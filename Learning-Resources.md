@@ -16,5 +16,5 @@ And there are [https://www.youtube.com/playlist?list=PL0-84-yl1fUnRuXGFe_F7qSH1L
 
 Talk Python Training
 Michael Kennedy of Talk Python podcast provides great video training. 
-https://training.talkpython.fm/
-(incidentally, until the end of Oct 2019 you can get some of the courses there in this [https://www.humblebundle.com/level-up-your-python?hmb_source=navbar&hmb_medium=product_tile&hmb_campaign=tile_index_2](Humble Bundle)
+[https://training.talkpython.fm/](Talk Python) 
+(incidentally, until the end of Oct 2019 you can get some of the courses there in this [https://www.humblebundle.com/level-up-your-python?](Humble Bundle)
