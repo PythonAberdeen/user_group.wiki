@@ -18,5 +18,5 @@ And there are [fifteen videos](https://www.youtube.com/playlist?list=PL0-84-yl1f
 
 Talk Python Training
 Michael Kennedy of Talk Python podcast provides great video training. 
-[Talk Python[(https://training.talkpython.fm/). 
+[Talk Python](https://training.talkpython.fm/). 
 Incidentally, until the end of Oct 2019 you can get some of the courses there in this [Humble Bundle](https://www.humblebundle.com/level-up-your-python?)
