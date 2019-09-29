@@ -20,3 +20,8 @@ Inspiration for group activities at Python Aberdeen meetings/
 ### Humble Bundle
 [Humble Level Up Your Python Bundle](https://www.humblebundle.com/level-up-your-python)
 A ton of ebooks at HB's usual bargain prices. On offer only until the end of September.
+
+### Code First: Girls
+[Code First: Girls](https://codefirstgirls.arlo.co/w/)
+Code First: Girls runs free, in-person, part-time coding courses for female/non binary identifying young individuals across the UK and Ireland.
+[October 2019 courses in Aberdeen](https://codefirstgirls.arlo.co/w/upcoming/location-aberdeen/)
