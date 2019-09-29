@@ -23,5 +23,5 @@ A ton of ebooks at HB's usual bargain prices. On offer only until the end of Sep
 
 ### Code First: Girls
 [Code First: Girls](https://codefirstgirls.arlo.co/w/)
-Code First: Girls runs free, in-person, part-time coding courses for female/non binary identifying young individuals across the UK and Ireland.
+runs free, in-person, part-time coding courses for female/non binary identifying young individuals across the UK and Ireland.
 [October 2019 courses in Aberdeen](https://codefirstgirls.arlo.co/w/upcoming/location-aberdeen/)
