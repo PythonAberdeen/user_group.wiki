@@ -12,10 +12,9 @@ A tutorial by Ted Petrou of DunderData. Careful explanation of installation and 
 [PyImageSearch](https://www.pyimagesearch.com/start-here-learn-computer-vision-opencv/)  
 This OpenCV, deep learning, and Python blog is written by Adrian Rosebrock. Master OpenCV, deep learning, Python, and computer vision through my OpenCV and deep learning articles, tutorials, and guides. Tons of free and paid-for material on this site.
 
-### Python Project Night
-##### Hands on Python programming for Chicago Pythonistas
+### Python Project Night - "Hands on Python programming for Chicago Pythonistas"
 [Python challenges for Pythonistas](https://github.com/chicagopython/CodingWorkshops)  
-Inspiration for group activities at Python Aberdeen meetings
+Inspiration for group activities at Python Aberdeen meetings?
 
 ### Humble Bundle
 [Humble Level Up Your Python Bundle](https://www.humblebundle.com/level-up-your-python)  
