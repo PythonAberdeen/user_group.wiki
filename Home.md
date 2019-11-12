@@ -6,4 +6,4 @@ Our normal meetings are
 * 18:30 [Speakers](speakers) slot(s)
 * 19:00 Practical sessions 
 
-You can sign up to attend our meet-ups [here](https://ti.to/code-the-city/admin/events). 
+You can sign up to attend our meet-ups [here](https://ti.to/code-the-city/events). 
