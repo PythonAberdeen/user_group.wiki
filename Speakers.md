@@ -30,4 +30,4 @@ This page will contain links to previous speakers and their slides if they permi
 
 [mastodon]: https://raw.githubusercontent.com/PythonAberdeen/talks/master/mast.png "Mastodon"
 [twitter]: https://raw.githubusercontent.com/PythonAberdeen/talks/master/twitter-small.png "Twitter"
-[github]: https://raw.githubusercontent.com/PythonAberdeen/talks/master/github-24.png "GitHub"
+[github]: https://raw.githubusercontent.com/PythonAberdeen/talks/master/github-24-invert.png "GitHub"
