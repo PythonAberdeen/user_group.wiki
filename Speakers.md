@@ -19,10 +19,7 @@ This page will contain links to previous speakers and their slides if they permi
 | Mar-21 | Bartłomiej Chybowski | [![enzo-bc][github]](https://github.com/enzo-bc) | [![bartchybowski][twitter]](https://twitter.com/bartchybowski) | Machine Learning pipeline using scikit-learn | |
 | Apr-21 | Tony Roberts | | | Writing Excel Add-ins in Python | |
 | May-21 | Zoe Gadon | | | Stop Playing With Your Self: An Intro to Functional Programming in Python | |
-| Jun-21 | | | | | |
 | Jul-21 | Euan Wielewski | | | Green Thumb Tech: Using a Raspberry Pi to monitor your house plants | |
-| Aug-21 | | | | | |
-| Sep-21 | | | | | |
 | Oct-21 | Arturo Regalado | | | Automate the boring and focus on the exciting | |
 | Nov-21 | Rob McWilliam | [![ormiret][github]](https://github.com/ormiret) | [![ormiret][twitter]](https://twitter.com/ormiret) | Structural Pattern Matching in Python | |
 | Dec-21 | Dr Lee A. Christie | [![leechristie][github]](https://github.com/leechristie) | [![0x1ac][mastodon]](https://techhub.social/0x1ac) | (Christmas) Wrappers and Decorators | |
