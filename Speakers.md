@@ -27,7 +27,7 @@ This page will contain links to previous speakers and their slides if they permi
 | Feb-22 | Arturo Regalado | | | Deploying your data analytics Python project using Heroku | |
 | Mar-22 | Ian Watt | [![watty62][github]](https://github.com/watty62) | [![watty62][mastodon]](https://mstdn.social/watty62) | Python and Wikidata - a match made in heaven? | |
 | May-22 | Dr Lee A. Christie | [![leechristie][github]](https://github.com/leechristie) | [![0x1ac][mastodon]](https://techhub.social/0x1ac) | Code Kata | |
-| Jun-22 | AOpen Data Scotland | | | Crowdsourcing and aggregating open datasets across the country | |
+| Jun-22 | Open Data Scotland | | [![opendata_sco][twitter]](https://twitter.com/opendata_sco) | Crowdsourcing and aggregating open datasets across the country | |
 | Jul-22 | Mike Driscoll | | | Creating GUIs with PySimpleGUI | |
 | Aug-22 | Dr Carlos Moreno-Garcia | [![carlosfmorenog][github]](https://github.com/carlosfmorenog) | [![CarlosFMorenoG][twitter]](https://twitter.com/CarlosFMorenoG) | Using RISE Slides with Jupyter Notebooks | |
 | Oct-22 | Rob McWilliam | [![ormiret][github]](https://github.com/ormiret) | [![ormiret][twitter]](https://twitter.com/ormiret) | Real world Python Web Development | |
