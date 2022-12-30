@@ -10,7 +10,6 @@ This page will contain links to previous speakers and their slides if they permi
 | Mar-20 | Dr Carlos Moreno-Garcia | [![carlosfmorenog][github]](https://github.com/carlosfmorenog) | [![CarlosFMorenoG][twitter]](https://twitter.com/CarlosFMorenoG) | Data Wrangling (or How I Stopped Using Excel for Everything) | [Slides](https://github.com/PythonAberdeen/talks/tree/master/mar2020) |
 | Jul-20 | Dr Lee A. Christie | [![leechristie][github]](https://github.com/leechristie) | [![0x1ac][mastodon]](https://techhub.social/0x1ac) | Git and GitHub: Version Control and Social Coding | |
 | Aug-20 | Ian Watt | [![watty62][github]](https://github.com/watty62) | [![watty62][mastodon]](https://mstdn.social/watty62) | Scraping the Web with Python Tools | |
-| Sep-20 | | | | | |
 | Oct-20 | Dr Lee A. Christie | [![leechristie][github]](https://github.com/leechristie) | [![0x1ac][mastodon]](https://techhub.social/0x1ac) | Defining Classes: Introduction to Object-Oriented Programming in Python | |
 | Nov-20 | Dr Eyad Elyan | | | Using Streamlit.Io to create interactive Machine Learning applications in Python | |
 | Dec-20 | Dr Carlos Moreno-Garcia | [![carlosfmorenog][github]](https://github.com/carlosfmorenog) | [![CarlosFMorenoG][twitter]](https://twitter.com/CarlosFMorenoG) | Data Visualisation in Python | |
