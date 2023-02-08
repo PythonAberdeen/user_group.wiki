@@ -31,6 +31,8 @@ This page will contain links to previous speakers and their slides if they permi
 | Aug-22 | Dr Carlos Moreno-Garcia | [![carlosfmorenog][github]](https://github.com/carlosfmorenog) | [![CarlosFMorenoG][twitter]](https://twitter.com/CarlosFMorenoG) | Using RISE Slides with Jupyter Notebooks | |
 | Oct-22 | Rob McWilliam | [![ormiret][github]](https://github.com/ormiret) | [![ormiret][twitter]](https://twitter.com/ormiret) | Real world Python Web Development | |
 | Nov-22 | Ian Watt | [![watty62][github]](https://github.com/watty62) |  [![watty62][mastodon]](https://mstdn.social/@watty62) | An Introuction to Regular Expressions in Python | |
+| Jan-23 | | | | | |
+| Feb-23 | Dr Lee A. Christie | [![leechristie][github]](https://github.com/leechristie) | [![0x1ac][mastodon]](https://techhub.social/@0x1ac) | Dice Poker - Create your own AI | [Slides](https://github.com/leechristie/dice-poker/blob/main/apug-feb-2023.pptx) |
 
 [mastodon]: https://raw.githubusercontent.com/PythonAberdeen/talks/master/mast.png "Mastodon"
 [twitter]: https://raw.githubusercontent.com/PythonAberdeen/talks/master/twitter-small.png "Twitter"
