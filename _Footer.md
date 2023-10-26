@@ -1,1 +1,1 @@
-[𝕏](https://twitter.com/pythonaberdeen) | [Slack](https://python-aberdeen.slack.com) 
+[𝕏](https://twitter.com/pythonaberdeen) | Slack
