@@ -1,1 +1,1 @@
-[𝕏](https://twitter.com/pythonaberdeen) | [Slack](https://join.slack.com/t/codethecity/shared_invite/zt-ebfpmtdt-wMnHGebBCNJTCEInaYCwNw)
+[Slack](https://join.slack.com/t/codethecity/shared_invite/zt-ebfpmtdt-wMnHGebBCNJTCEInaYCwNw) | [𝕏](https://twitter.com/pythonaberdeen) |  [Website](https://pythonaberdeen.github.io) 
