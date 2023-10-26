@@ -30,10 +30,16 @@ This page will contain links to previous speakers and their slides if they permi
 | Jul-22 | Mike Driscoll | | | Creating GUIs with PySimpleGUI | |
 | Aug-22 | Dr Carlos Moreno-Garcia | [![carlosfmorenog][github]](https://github.com/carlosfmorenog) | [![CarlosFMorenoG][twitter]](https://twitter.com/CarlosFMorenoG) | Using RISE Slides with Jupyter Notebooks | |
 | Oct-22 | Rob McWilliam | [![ormiret][github]](https://github.com/ormiret) | [![ormiret][twitter]](https://twitter.com/ormiret) | Real world Python Web Development | |
-| Nov-22 | Ian Watt | [![watty62][github]](https://github.com/watty62) |  [![watty62][mastodon]](https://mstdn.social/@watty62) | An Introuction to Regular Expressions in Python | |
-| Jan-23 | | | | | |
+| Nov-22 | Ian Watt | [![watty62][github]](https://github.com/watty62) | [![watty62][mastodon]](https://mstdn.social/@watty62) | An Introuction to Regular Expressions in Python | |
 | Feb-23 | Dr Lee A. Christie | [![leechristie][github]](https://github.com/leechristie) | [![0x1ac][mastodon]](https://techhub.social/@0x1ac) | Dice Poker - Create your own AI | [Slides](https://github.com/leechristie/dice-poker/blob/main/apug-feb-2023.pptx), [Repo](https://github.com/leechristie/dice-poker) |
+| Mar-23 | Ian Watt | [![watty62][github]](https://github.com/watty62) | [![watty62][mastodon]](https://mstdn.social/@watty62) | Python and Data in Code The City's nine year history | |
+| Apr-23 | Dr Carlos Moreno-Garcia | [![carlosfmorenog][github]](https://github.com/carlosfmorenog) | [![CarlosFMorenoG][twitter]](https://twitter.com/CarlosFMorenoG) | Fingerpring Matching with Python | |
+| May-23 | Arturo Regalado | | | Animal face-off: Pandas vs. Polars – The battle of data analysis libraries in Python | |
+| Jun-23 | Rory Gianni | | | Exploring Companies data with Companies House API and Python | |
+| Aug-23 | Steven Wallace | | | Pytorch - an Introduction to Machine Learning | |
+| Sep-23 | Rob McWilliam | [![ormiret][github]](https://github.com/ormiret) | [![ormiret][twitter]](https://twitter.com/ormiret) | Async Python | |
+| Nov-23 | Dr Lee A. Christie | [![leechristie][github]](https://github.com/leechristie) | [![0x1ac][mastodon]](https://techhub.social/@0x1ac) | Gradual Static Typing in Python | |
 
 [mastodon]: https://raw.githubusercontent.com/PythonAberdeen/talks/master/mast.png "Mastodon"
-[twitter]: https://raw.githubusercontent.com/PythonAberdeen/talks/master/twitter-small.png "Twitter"
+[twitter]: https://raw.githubusercontent.com/PythonAberdeen/talks/master/x-small.png "𝕏"
 [github]: https://raw.githubusercontent.com/PythonAberdeen/talks/master/github-24-invert.png "GitHub"
