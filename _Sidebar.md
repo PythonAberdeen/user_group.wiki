@@ -2,4 +2,4 @@
 
 [Learning Resources](https://github.com/PythonAberdeen/user_group/wiki/Learning-Resources)
 
-[Speakers' Slides](https://github.com/PythonAberdeen/user_group/wiki/speakers)
+[Speakers and Slides](https://github.com/PythonAberdeen/user_group/wiki/speakers)
