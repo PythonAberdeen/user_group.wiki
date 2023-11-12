@@ -38,7 +38,8 @@ This page will contain links to previous speakers and their slides if they permi
 | Jun-23 | Rory Gianni | | | Exploring Companies data with Companies House API and Python | |
 | Aug-23 | Steven Wallace | | | Pytorch - an Introduction to Machine Learning | |
 | Sep-23 | Rob McWilliam | [![ormiret][github]](https://github.com/ormiret) | [![ormiret][twitter]](https://twitter.com/ormiret) | Async Python | |
-| Nov-23 | Dr Lee A. Christie | [![leechristie][github]](https://github.com/leechristie) | [![0x1ac][mastodon]](https://techhub.social/@0x1ac) | Gradual Static Typing in Python | |
+| Nov-23 | Dr Lee A. Christie | [![leechristie][github]](https://github.com/leechristie) | [![0x1ac][mastodon]](https://techhub.social/@0x1ac) | Gradual Static Typing in Python | [Slides](https://github.com/leechristie/typing-talk/releases/download/slides/Gradual.Static.Typing.in.Python.pptx), [Repo](https://github.com/leechristie/typing-talk) |
+| Dec-23 | Arturo Regalado | | | The Importance of Testing your Python Code | |
 
 [mastodon]: https://raw.githubusercontent.com/PythonAberdeen/talks/master/mast.png "Mastodon"
 [twitter]: https://raw.githubusercontent.com/PythonAberdeen/talks/master/x-small.png "𝕏"
