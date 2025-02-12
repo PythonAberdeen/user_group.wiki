@@ -40,6 +40,7 @@ This page will contain links to previous speakers and their slides if they permi
 | Sep-23 | Rob McWilliam | [![ormiret][github]](https://github.com/ormiret) | [![ormiret][twitter]](https://twitter.com/ormiret) | Async Python | |
 | Nov-23 | Dr Lee A. Christie | [![leechristie][github]](https://github.com/leechristie) | [![0x1ac][mastodon]](https://techhub.social/@0x1ac) | Gradual Static Typing in Python | [Slides](https://github.com/leechristie/typing-talk/releases/download/slides/Gradual.Static.Typing.in.Python.pptx), [Repo](https://github.com/leechristie/typing-talk) |
 | Dec-23 | Arturo Regalado | | | The Importance of Testing your Python Code | |
+| Feb-23 | Dr Carlos Moreno-Garcia | [![carlosfmorenog][github]](https://github.com/carlosfmorenog) | [![CarlosFMorenoG][twitter]](https://twitter.com/CarlosFMorenoG) | How green is your code? Evaluating Python's sustainability | |
 
 [mastodon]: https://raw.githubusercontent.com/PythonAberdeen/talks/master/mast.png "Mastodon"
 [twitter]: https://raw.githubusercontent.com/PythonAberdeen/talks/master/x-small.png "𝕏"
